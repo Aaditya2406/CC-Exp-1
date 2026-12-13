@@ -373,39 +373,6 @@ Threads fairness:
 | Average Latency | **0.57 ms** |
 | Maximum Latency | **1.11 ms** |
 | 95th Percentile Latency | **0.61 ms** |
-
-### 7.5 Screenshots
-
-<p align="center">
-  <img src="Type2/hostnamectl.png" width="85%" alt="hostnamectl and lscpu"><br>
-  <em>Figure B.1 — <code>hostnamectl</code> (Virtualization: vmware, Ubuntu 22.04.5 LTS) and the start of <code>lscpu</code>.</em>
-</p>
-
-<p align="center">
-  <img src="Type2/lscpu.png" width="85%" alt="lscpu"><br>
-  <em>Figure B.2 — <code>lscpu</code>: 8 vCPUs, Intel Core i7-14700, Hypervisor vendor VMware, Virtualization type full.</em>
-</p>
-
-<p align="center">
-  <img src="Type2/free_h.png" width="85%" alt="free, df and top"><br>
-  <em>Figure B.3 — <code>free -h</code> (7.7 GiB RAM), <code>df -h</code> (20 GB root disk, 65 % used) and <code>top</code> (97 % idle).</em>
-</p>
-
-<p align="center">
-  <img src="Type2/Sysbench_install.png" width="85%" alt="Sysbench installation"><br>
-  <em>Figure B.4 — <code>sudo apt update</code> and <code>sudo apt install sysbench -y</code> (sysbench 1.0.20+ds-2 from the Ubuntu jammy repository).</em>
-</p>
-
-<p align="center">
-  <img src="Type2/Sysbench_ver.png" width="85%" alt="Sysbench version and run"><br>
-  <em>Figure B.5 — <code>sysbench --version</code> (1.0.20), the first command typo (missing space before <code>run</code>) and the corrected benchmark run.</em>
-</p>
-
-<p align="center">
-  <img src="Type2/Sysbench_cpu.png" width="85%" alt="Sysbench CPU result"><br>
-  <em>Figure B.6 — Complete Sysbench CPU result on VMware Workstation: 1758.60 events/s, 17,588 events.</em>
-</p>
-
 ---
 
 ## 8. Consolidated Results
@@ -440,7 +407,6 @@ All graphs are generated with **matplotlib** by [`scripts/generate_graphs.py`](s
 
 ### 9.1 CPU Throughput (Events per Second)
 
-<p align="center"><img src="graphs/02_events_per_second.png" width="95%" alt="Events per second"></p>
 
 **What the graph shows:**
 
@@ -450,7 +416,6 @@ All graphs are generated with **matplotlib** by [`scripts/generate_graphs.py`](s
 
 ### 9.2 Work Completed in 10 Seconds
 
-<p align="center"><img src="graphs/03_total_events_and_time_per_event.png" width="95%" alt="Total events and time per event"></p>
 
 **What the graph shows:**
 
@@ -459,8 +424,6 @@ All graphs are generated with **matplotlib** by [`scripts/generate_graphs.py`](s
 
 ### 9.3 Latency Statistics
 
-<p align="center"><img src="graphs/04_latency_comparison.png" width="85%" alt="Latency comparison"></p>
-
 **What the graph shows:**
 
 - **Min, average and 95th-percentile** latencies are **nearly identical** (0.55–0.65 ms). The *typical* event takes the same time on both hypervisors.
@@ -468,7 +431,6 @@ All graphs are generated with **matplotlib** by [`scripts/generate_graphs.py`](s
 
 ### 9.4 Latency Consistency (Jitter)
 
-<p align="center"><img src="graphs/05_latency_consistency.png" width="95%" alt="Latency consistency"></p>
 
 **What the graph shows:**
 
@@ -480,13 +442,11 @@ All graphs are generated with **matplotlib** by [`scripts/generate_graphs.py`](s
 
 ### 9.5 Relative Performance
 
-<p align="center"><img src="graphs/06_relative_performance.png" width="85%" alt="Relative performance"></p>
 
 **What the graph shows:** with Type-1 set to 100 on every metric (higher = better), Type-2 scores **101.8–106.6** on the throughput and typical-latency metrics, and **250.5** on maximum latency. So the two are **practically equal** on average speed, and the main difference is in **occasional delays**.
 
 ### 9.6 Type-2 VM Resource Snapshot
 
-<p align="center"><img src="graphs/07_type2_vm_resources.png" width="95%" alt="Type-2 VM resources"></p>
 
 **What the graph shows:**
 
