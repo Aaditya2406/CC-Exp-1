@@ -68,7 +68,6 @@ There are two kinds of hypervisor:
 | Examples | **Proxmox VE (KVM)**, VMware ESXi, Microsoft Hyper-V, Xen | **VMware Workstation**, Oracle VirtualBox, Parallels |
 | Managed through | Web interface / remote console | Desktop application window |
 
-<p align="center"><img src="graphs/01_hypervisor_architecture.png" width="90%" alt="Hypervisor architecture"></p>
 
 Because a Type-2 hypervisor has an **extra layer** (the host OS), it is usually expected to be a little slower. This experiment **measures** whether that is true for CPU work.
 
